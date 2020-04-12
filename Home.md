@@ -23,7 +23,7 @@ Network communication software engineer, Andrew Lin, has been a “weekend maker
 
 TSAI Chi-Hung
 Coming from a background in information, Tsai Chi-Hung works with new media art and focuses on merging analog and digital elements in a diverse range of ways. In recent years, he continues to experiment and collaborate with people from different disciplines and specializes in integrating different technologies to explore different media’s potential. 
---------------------------------------------------------------------------------
+
 Presenter: Taiwan Contemporary Culture Lab (C-LAB), The Clusters for Experimental Technology Media (CETM)
 
 Concept Director: Escher Tsai
